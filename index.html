@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/9d776a3f45.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles/styles.css">
+    <!-- <link rel="stylesheet" href="/src/scss/style.scss"> during development -->
+    <link rel="stylesheet" href="/dist/style.css"> <!-- during production -->
+    <title>Apple Cart</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <h1 class="header-title">AppleCart</h1>
+            <div class="cart-container">
+                <i class="cart-icon fa-solid fa-cart-arrow-down" onclick="cartDropdown()">
+                    <span class="cart-icon_count">0</span>
+                </i>
+            <!-- cart dropdown -->
+                <div class="cart-dropdown">
+                    <span class="close" id="closeDropdown" onclick="closeDropdown()">&times;</span>
+                    <div class="cart-dropdown_upper">
+                        <ul class="cart-dropdown_items">
+                            <!-- populate with js -->
+                        </ul>
+                    </div>
+                    <div class="cart-dropdown_lower">
+                        <p class="cart-dropdown_total">Total: $<span class="cart-dropdown_total-price">0.00</span></p>
+                        <button class="clear-basket">Clear Basket <i class="fa-solid fa-trash"></i></button>
+                        <button class="checkout">Checkout Now <i class="fa-solid fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header> 
+    
+    <main class="store">
+        <section class="products">
+        </section> 
+        <!-- <p class="page-count"></p> -->
+    </main>
+    
+    
+
+    <footer class="footer">
+        <p class="copyright">&copy;&nbsp;<span id="year"></span>&nbsp;Apple Store. All rights reserved.</p>
+    </footer>
+</body>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const yearSpan = document.getElementById('year');
+        yearSpan.textContent = new Date(). getFullYear();
+    });
+</script>
+<!-- <script type="module" src="index.js"></script> -->
+<script type="module" src="src/js/script.js"></script>
+<script src="src/js/products.js"></script>
+<div class="toast-container"></div>
+</html>
