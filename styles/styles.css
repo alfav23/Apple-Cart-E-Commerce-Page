@@ -308,6 +308,7 @@ button {
     transform: translateY(20px);
     transition: opacity 0.4s, transform 0.4s;
     transform: translateY(0);
+    pointer-events: none;
 }
 
 .toast-success {
